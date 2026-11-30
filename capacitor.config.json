@@ -1,0 +1,9 @@
+{
+  "appId": "com.sonora.mp3player",
+  "appName": "Sonora MP3",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0D0F13"
+  }
+}

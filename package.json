@@ -1,0 +1,15 @@
+{
+  "name": "sonora-mp3-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Android APK project for Sonora MP3 built with Capacitor and GitHub Actions.",
+  "scripts": {
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
